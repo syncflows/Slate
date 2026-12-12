@@ -1,0 +1,2 @@
+# Slate
+Slate gallery app
